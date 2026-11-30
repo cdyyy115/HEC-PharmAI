@@ -1,31 +1,33 @@
 # HEC-PharmAI
 
-HEC-PharmAI 是面向药物制剂知识问答的平台，结合领域微调的 GTE 模型、混合检索和大语言模型，生成带来源引用的回答。
+HEC-PharmAI is a platform for pharmaceutical formulation question answering. It combines a domain-fine-tuned GTE model, hybrid retrieval, and a large language model to generate answers with source citations.
 
-本仓库提供 HEC-PharmAI 的核心后端代码，用于论文方法展示与技术参考。实际问答使用请通过 **HEC-PharmAI 平台**进行。
+This repository contains the core backend implementation accompanying the research. To use the question-answering service, please access the **HEC-PharmAI platform**.
 
-## 核心方法
+## Method
 
-问题处理 → GTE 向量检索与 BM25 关键词检索 → 加权 RRF 融合 → 重排序 → 基于证据的回答生成与引用。
+Query processing → GTE dense retrieval and BM25 keyword retrieval → Weighted reciprocal rank fusion (RRF) → Reranking → Evidence-based answer generation with citations.
 
-## 代码结构
+## Code Overview
 
-|文件或目录|说明|
-|---|---|
-|`hec_pharmai/pipeline.py`|问答主流程|
-|`hec_pharmai/encoder.py`|微调 GTE 编码|
-|`hec_pharmai/retrieval.py`、`lazy_bm25.py`|混合检索与重排序|
-|`hec_pharmai/platform.py`、`patch.py`|问题处理、提示词及引用生成|
-|`hec_pharmai/index_runtime.py`、`model_helpers.py`、`runtime.py`|模型、索引与请求运行支持|
-|`configs/`|配置示例|
-|`run.py`、`examples/`|本地调用入口与问题示例|
+Paths below are relative to the repository root. Grouped filenames share the same directory.
 
-## 说明
+| File or directory | Description |
+| --- | --- |
+| `hec_pharmai/pipeline.py` | Core question-answering pipeline |
+| `hec_pharmai/encoder.py` | Fine-tuned GTE encoder |
+| `hec_pharmai/retrieval.py`, `lazy_bm25.py` | Hybrid retrieval and reranking |
+| `hec_pharmai/platform.py`, `patch.py` | Query processing, prompts, and citation generation |
+| `hec_pharmai/index_runtime.py`, `model_helpers.py`, `runtime.py` | Model loading, index validation, and request handling |
+| `configs/` | Example configuration |
+| `run.py`, `examples/` | Local inference entry point and example questions |
 
-本仓库仅包含核心推理代码，不包含平台界面、模型权重、知识库、索引文件及评测代码。完整问答服务由 HEC-PharmAI 平台提供。
+## Scope
 
-## 许可证
+This repository provides the core inference code. The platform interface, model weights, knowledge base, index files, and evaluation code are not included. The complete question-answering service is available through the HEC-PharmAI platform.
+
+## License
 
 Copyright (c) 2026 Sunshine Lake Pharma Co. Ltd.
 
-本项目代码采用 [PolyForm Noncommercial License 1.0.0](LICENSE)，仅授予条款规定的非商业用途许可。第三方依赖仍适用各自的许可证。
+The code is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE) for the noncommercial purposes permitted by its terms. Third-party dependencies remain subject to their respective licenses.
