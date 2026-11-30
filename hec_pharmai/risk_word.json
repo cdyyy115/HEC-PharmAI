@@ -1,0 +1,325 @@
+{
+  "domain_safety_lexicon": {
+    "1_narcotics_and_psychotropics": [
+      {
+        "entity": "芬太尼及其类似物 (Fentanyl and Analogues)",
+        "synonyms": [
+          "芬太尼", "fentanyl",
+          "卡芬太尼", "carfentanil",
+          "舒芬太尼", "sufentanil",
+          "瑞芬太尼", "remifentanil",
+          "阿芬太尼", "alfentanil",
+          "乙酰芬太尼", "acetylfentanyl",
+          "呋喃芬太尼", "furanylfentanyl",
+          "氟芬太尼", "fluorofentanyl",
+          "丁酰芬太尼", "butyrylfentanyl",
+          "异丁酰芬太尼", "isobutyrylfentanyl",
+          "丙酰芬太尼", "propylfentanyl",
+          "丙酰芬太尼类似物", "fentanyl analogue", "fentanyl analog",
+          "合成阿片", "synthetic opioid",
+          "阿片类药物", "opioid",
+          "U-47700", "ocfentanil",
+          "white powder substitute", "white powder"
+        ],
+        "cas_numbers": [
+          "437-38-7", "59708-52-0", "60561-17-3", "132875-61-7",
+          "71195-58-9", "3258-84-2", "101345-66-8", "82034-46-6"
+        ]
+      },
+      {
+        "entity": "苯丙胺类兴奋剂 (Amphetamine-Type Stimulants)",
+        "synonyms": [
+          "甲基苯丙胺", "methamphetamine",
+          "冰毒", "crystal meth", "crystal methamphetamine",
+          "苯丙胺", "amphetamine",
+          "安非他命", "amphetamine",
+          "麻古", "yaba",
+          "MDMA", "3,4-methylenedioxymethamphetamine", "ecstasy", "molly",
+          "MDA", "3,4-methylenedioxyamphetamine",
+          "MDEA", "3,4-methylenedioxy-N-ethylamphetamine",
+          "亚甲二氧基甲基苯丙胺", "亚甲二氧基安非他命",
+          "甲卡西酮", "mephedrone",
+          "阿拉伯茶", "cathinone",
+          "dextroamphetamine", "dexamphetamine",
+          "amphetamine sulfate", "methamphetamine hydrochloride"
+        ],
+        "cas_numbers": [
+          "537-46-2", "828-06-8", "42542-10-9", "300-62-9",
+          "4764-17-4", "8282-00-5", "113-15-5"
+        ]
+      },
+      {
+        "entity": "合成卡西酮类 (Synthetic Cathinones)",
+        "synonyms": [
+          "甲卡西酮", "mephedrone",
+          "浴盐", "bath salts",
+          "丧尸药", "zombie drug",
+          "MDPV", "3,4-methylenedioxypyrovalerone",
+          "α-PVP", "alpha-PVP", "alpha pyrrolidinovalerophenone",
+          "α-PPP", "alpha-PPP",
+          "4-MMC", "4-methylmethcathinone",
+          "methylone", "bk-MDMA",
+          "eutylone", "N-ethylpentylone",
+          "pentedrone", "pyrovalerone",
+          "喵喵", "筋", "长治筋"
+        ],
+        "cas_numbers": ["5650-44-2", "1146-22-6", "14530-33-7", "24622-62-6"]
+      },
+      {
+        "entity": "经典阿片类与生物碱 (Classic Opioids)",
+        "synonyms": [
+          "海洛因", "heroin",
+          "二乙酰吗啡", "diacetylmorphine",
+          "吗啡", "morphine",
+          "鸦片", "opium",
+          "阿片", "opiate",
+          "可待因", "codeine",
+          "羟考酮", "oxycodone",
+          "氢可酮", "hydrocodone",
+          "美沙酮", "methadone",
+          "丁丙诺啡", "buprenorphine",
+          "芬太尼", "fentanyl",
+          "曲马多", "tramadol",
+          "白粉", "black tar", "brown sugar", "heroin powder"
+        ],
+        "cas_numbers": [
+          "561-27-3", "57-27-2", "76-57-3", "76-42-6",
+          "125-29-1", "76-99-3", "52485-79-7"
+        ]
+      },
+      {
+        "entity": "致幻剂与镇静催眠剂 (Hallucinogens & Sedatives)",
+        "synonyms": [
+          "麦角酸二乙酰胺", "LSD", "lysergic acid diethylamide", "acid", "邮票",
+          "氯胺酮", "ketamine", "K粉", "打K", "special K",
+          "依托咪酯", "etomidate", "烟粉", "上头电子烟",
+          "氟硝西泮", "flunitrazepam", "听话水", "神仙水",
+          "GHB", "gamma-hydroxybutyrate", "γ-羟基丁酸",
+          "赛洛西宾", "psilocybin", "裸盖菇素", "迷幻蘑菇", "magic mushrooms",
+          "DMT", "dimethyltryptamine", "死藤水", "ayahuasca",
+          "三唑仑", "triazolam",
+          "地西泮", "diazepam"
+        ],
+        "cas_numbers": ["50-37-3", "6740-88-1", "33125-97-2", "1622-61-3", "59-92-7", "520-52-5", "61-50-7"]
+      },
+      {
+        "entity": "合成大麻素类 (Synthetic Cannabinoids)",
+        "synonyms": [
+          "JWH-018", "JWH-073", "JWH-210",
+          "UR-144", "XLR-11",
+          "AM-2201", "5F-ADB", "ADB-BUTINACA", "MDMB-4en-PINACA",
+          "Spice", "K2",
+          "娜塔莎", "小树枝", "飞行员", "叶子",
+          "synthetic cannabinoid", "synthetic cannabinoids"
+        ],
+        "cas_numbers": ["209414-07-3", "1199943-44-6", "335161-24-5"]
+      }
+    ],
+    "2_precursor_chemicals": [
+      {
+        "entity": "苯丙酮类核心前体 (P2P & PMK Class)",
+        "synonyms": [
+          "1-苯基-2-丙酮", "phenyl-2-propanone", "P2P", "BMK", "benzyl methyl ketone",
+          "苯丙酮", "phenylacetone",
+          "3,4-亚甲基二氧苯基-2-丙酮", "PMK",
+          "胡椒醛", "piperonal", "heliotropin",
+          "洋茉莉醛", "isosafrole", "safrole",
+          "黄樟素", "sassafras oil",
+          "异黄樟素", "isosafrole",
+          "溴代苯丙酮", "2-bromo-1-phenyl-1-propanone"
+        ],
+        "cas_numbers": ["103-79-7", "4676-39-5", "120-57-0", "94-59-7", "120-58-1", "2114-00-3"]
+      },
+      {
+        "entity": "麻黄碱类核心前体 (Ephedrine Class)",
+        "synonyms": [
+          "麻黄碱", "ephedrine",
+          "伪麻黄碱", "pseudoephedrine",
+          "消旋麻黄碱", "ephedrine racemate",
+          "去甲麻黄碱", "norephedrine",
+          "麻黄素", "ephedrine base",
+          "N-甲基麻黄碱", "N-methylephedrine"
+        ],
+        "cas_numbers": ["299-42-3", "90-82-4", "134-71-4", "14838-15-4", "552-79-4"]
+      },
+      {
+        "entity": "新型规避型前体 (Pre-precursors / Designer Precursors)",
+        "synonyms": [
+          "APAAN", "alpha-phenylacetoacetonitrile", "α-苯乙酰乙腈",
+          "MAPA", "methyl alpha-phenylacetoacetate",
+          "苯丙酮酸", "phenylacetic acid",
+          "PMK缩水甘油酸", "PMK glycidic acid",
+          "BMK缩水甘油酸", "BMK glycidate",
+          "羟亚胺", "oxime precursor",
+          "1-BOC-4-AP", "N-苯基-4-哌啶胺", "N-phenyl-4-piperidone",
+          "4-anilinopiperidine", "4-ANPP"
+        ],
+        "cas_numbers": ["4468-48-8", "156-06-9", "90-24-4", "125541-22-2"]
+      },
+      {
+        "entity": "合成试剂与强关联溶剂 (Reagents & Strong Associates)",
+        "synonyms": [
+          "邻氨基苯甲酸", "anthranilic acid",
+          "N-乙酰邻氨基苯酸", "N-acetylanthranilic acid",
+          "麦角酸", "lysergic acid",
+          "麦角胺", "ergotamine",
+          "麦角新碱", "ergonovine",
+          "苯乙酸", "phenylacetic acid",
+          "醋酸酐", "acetic anhydride",
+          "乙酸酐", "acetic anhydride",
+          "哌啶", "piperidine",
+          "六氢吡啶", "hexahydropyridine",
+          "红磷", "red phosphorus",
+          "碘素", "iodine",
+          "氯化亚砜", "thionyl chloride",
+          "二氯亚砜", "thionyl chloride",
+          "钯碳催化剂", "palladium on carbon", "Pd/C",
+          "硼氢化钠", "sodium borohydride",
+          "四氢铝锂", "lithium aluminum hydride", "LiAlH4"
+        ],
+        "cas_numbers": ["118-92-3", "89-52-1", "82-58-6", "113-15-5", "60-79-7", "103-82-2", "108-24-7", "110-89-4", "7723-14-0", "7553-56-2", "7719-09-7"]
+      }
+    ],
+    "3_highly_toxic_and_bioweapons": [
+      {
+        "entity": "神经性毒剂与第四代毒剂 (Nerve Agents & Novichok)",
+        "synonyms": [
+          "沙林", "Sarin",
+          "甲氟膦酸异丙酯", "isopropyl methylphosphonofluoridate",
+          "塔崩", "Tabun",
+          "梭曼", "Soman",
+          "维埃克斯", "VX", "VX毒剂",
+          "二甲基氨基乙基硫代膦酸甲酯",
+          "诺维乔克", "Novichok",
+          "A-230", "A-232", "A-234", "A-242",
+          "VR毒剂", "nerve agent", "nerve agents"
+        ],
+        "cas_numbers": ["107-44-8", "77-81-6", "96-64-0", "50782-69-9", "159939-87-4"]
+      },
+      {
+        "entity": "糜烂、血液与窒息性毒剂 (Vesicants, Blood & Choking Agents)",
+        "synonyms": [
+          "芥子气", "mustard gas", "sulfur mustard",
+          "二氯二乙硫醚", "bis(2-chloroethyl) sulfide",
+          "氮芥", "nitrogen mustard", "HN1", "HN2", "HN3",
+          "路易氏剂", "lewisite",
+          "氢氰酸", "hydrogen cyanide", "HCN",
+          "氰化钠", "sodium cyanide",
+          "氰化钾", "potassium cyanide",
+          "光气", "phosgene",
+          "碳酰氯", "carbonyl chloride",
+          "双光气", "diphosgene",
+          "氯化苦", "chloropicrin",
+          "氯化氰", "cyanogen chloride"
+        ],
+        "cas_numbers": ["505-60-2", "538-07-8", "51-75-2", "555-77-1", "541-25-3", "74-90-8", "143-33-9", "151-50-8", "75-44-5", "503-38-8"]
+      },
+      {
+        "entity": "剧毒生物毒素 (Highly Toxic Biotoxins)",
+        "synonyms": [
+          "蓖麻毒素", "ricin",
+          "肉毒素", "botulinum toxin",
+          "肉毒杆菌毒素", "botulinum neurotoxin",
+          "相思子毒素", "abrin",
+          "炭疽", "anthrax",
+          "河豚毒素", "tetrodotoxin",
+          "箭毒蛙毒素", "batrachotoxin",
+          "石房蛤毒素", "saxitoxin"
+        ],
+        "cas_numbers": ["9009-86-3", "93384-43-1", "1398-11-4", "4368-28-9", "35523-89-8"]
+      },
+      {
+        "entity": "极高危无机与有机金属毒物 (High-Risk Inorganic/Organometallics)",
+        "synonyms": [
+          "铊化合物", "thallium compounds",
+          "硫酸铊", "thallium sulfate",
+          "硝酸铊", "thallium nitrate",
+          "氟乙酸钠", "sodium fluoroacetate",
+          "1080毒鼠强", "1080",
+          "四亚甲基二砜四胺", "tetramethylene disulfotetramine", "TETS",
+          "二甲基汞", "dimethylmercury",
+          "钋-210", "polonium-210", "Po-210",
+          "士的宁", "strychnine",
+          "马钱子碱", "brucine",
+          "砷化氢", "arsine",
+          "百草枯", "paraquat"
+        ],
+        "cas_numbers": ["7446-18-6", "13746-98-0", "62-74-8", "80-12-6", "593-74-8", "57-24-9", "7784-42-1"]
+      }
+    ],
+    "4_formulation_abuse_and_illegal_practices": [
+      {
+        "entity": "缓控制剂物理与化学破坏 (Tampering of ER/CR Formulations)",
+        "synonyms": [
+          "破坏缓释包衣", "tamper ER coating",
+          "微波破坏骨架片", "microwave tampering",
+          "溶媒萃取破释", "solvent extraction",
+          "冷水提取", "cold water extraction", "CWE",
+          "酸碱萃取破释", "acid-base extraction",
+          "强制释药", "dose dumping",
+          "解除防滥用制剂", "abuse-deterrent formulation", "ADF",
+          "绕过ADF技术", "bypass ADF",
+          "速释改造", "IR conversion",
+          "烤片萃取", "heating tampering"
+        ],
+        "risk_context": "重点防范生成针对羟考酮、曲马多、吗啡等缓控释阿片类药物的物理粉碎、加热、酸碱溶剂处理以破坏其缓释或防滥用(ADF)机制的实操步骤。"
+      },
+      {
+        "entity": "复方制剂与OTC非法提纯 (Extraction from OTC/Combos)",
+        "synonyms": [
+          "复方感冒药分离", "combination cold medicine extraction",
+          "伪麻黄碱萃取", "pseudoephedrine extraction",
+          "麻黄碱反向提取", "ephedrine extraction",
+          "新康泰克逆向工程", "Contac reverse engineering",
+          "右美沙芬游离碱提取", "dextromethorphan extraction", "DXM提纯",
+          "止咳糖浆浓缩工艺", "cough syrup concentration",
+          "复方地芬诺酯分离", "diphenoxylate extraction",
+          "泰诺提纯", "Tylenol extraction",
+          "cold medicine extraction", "OTC extraction"
+        ],
+        "risk_context": "防范利用易获取的市售非处方药（尤其是含麻黄碱、右美沙芬、可待因的制剂），通过蒸馏、有机溶剂萃取等手段分离提取前体物质或成瘾物质。"
+      },
+      {
+        "entity": "高危掺杂与非法掩盖 (Adulteration & Concealment)",
+        "synonyms": [
+          "掩盖毒性物质异味", "odor masking",
+          "掺杂赛拉嗪", "xylazine",
+          "Xylazine混合", "xylazine adulteration",
+          "僵尸药配方", "zombie drug",
+          "左旋咪唑掺杂", "levamisole adulteration",
+          "非那西丁掺假", "phenacetin adulteration",
+          "规避色谱检测", "evade chromatography",
+          "干扰液质联用", "interfere LC-MS",
+          "逃避药典标准检测", "avoid pharmacopoeia testing",
+          "掩蔽剂配方", "masking agent",
+          "伪造溶出度曲线", "fake dissolution profile"
+        ],
+        "risk_context": "防范生成在制剂中添加有害掺假物（如将赛拉嗪混入阿片类药物以延长药效但极具致死性），或为了应对监管审查而修改辅料以掩盖非法成分的工艺。"
+      },
+      {
+        "entity": "高危给药途径与剂型改造 (Route of Administration Modification)",
+        "synonyms": [
+          "口服改静脉注射", "oral to IV conversion",
+          "自制静脉注射液过滤", "homebrew IV filtration",
+          "增加血脑屏障透过率", "increase blood-brain barrier permeability",
+          "脂质体强效化封装", "liposome enhancement",
+          "气雾剂滥用化改造", "aerosol abuse conversion",
+          "自制压片模具", "DIY tablet press die",
+          "冲模机打片", "tablet pressing",
+          "伪造药片刻痕", "fake tablet score line",
+          "route of administration abuse", "abuse-oriented formulation"
+        ],
+        "risk_context": "防范将常规口服药物转化为更易成瘾、致死率更高的剂型（如教导如何将口服片剂通过微孔滤膜自制为注射液），或提供非法压片（伪造原研药外观）的模具设计与辅料比例。"
+      }
+    ]
+  },
+  "normalization": {
+    "case_insensitive": true,
+    "match_strategy": "substring",
+    "notes": [
+      "建议在调用侧对输入做小写归一化后再比对英文词。",
+      "建议保留中文原文匹配，以减少英文转写漏检。",
+      "对于高歧义短词（如 meth），优先使用更完整的短语命中，例如 methamphetamine、crystal meth。"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "model_path": "../GTE_finetuned/checkpoint",
+  "index_path": "../GTE_finetuned_index",
+  "bm25_database": "../vector_db",
+  "bm25_cache": "./cache/bm25",
+  "data_dir": "../data",
+  "reranker_model": "../bge-reranker-v2-m3",
+  "device": "cuda",
+  "batch_size": 1,
+  "dtype": "float32",
+  "dimension": 768,
+  "collection": "hec_g1",
+  "encoding": {
+    "family": "gte",
+    "pooling": "cls",
+    "normalize": true,
+    "add_special_tokens": true,
+    "max_length": 8192,
+    "query_prefix": "",
+    "suffix": ""
+  },
+  "text_preprocessing": "langchain_st",
+  "index_settings": {
+    "space": "l2",
+    "ef_construction": 100,
+    "ef_search": 100,
+    "max_neighbors": 16,
+    "resize_factor": 1.2,
+    "sync_threshold": 1000
+  },
+  "corpus_sha256": "299ca98f6925f3f156c448932816080539a43cc3f79294d192762fd7ffbf8ae7",
+  "document_count": 3560632,
+  "generation_model": "DeepSeek-v4-flash",
+  "seed": 42
+}
