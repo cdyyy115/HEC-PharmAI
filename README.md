@@ -22,9 +22,6 @@ Paths below are relative to the repository root. Grouped filenames share the sam
 | `configs/` | Example configuration |
 | `run.py`, `examples/` | Local inference entry point and example questions |
 
-## Scope
-
-This repository provides the core inference code. The platform interface, model weights, knowledge base, index files, and evaluation code are not included. The complete question-answering service is available through the HEC-PharmAI platform.
 
 ## License
 
